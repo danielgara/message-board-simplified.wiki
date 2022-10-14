@@ -13,7 +13,9 @@ Based on a board message project version that doesn't use Laravel Sail. I create
 * And a minimalistic CI/CD was defined. 
 
 Figure 1 shows the minimalistic CI/CD workflow.
-Missing figure.
+![CI/CD workflow](https://i.ibb.co/52WBhYh/Story-Hunter-drawio.png)
+
+**Note:** the previous implementation has many issues and concerns, about data persistence and more, but it is just a simple example of what I can do.
 
 ### Running or checking the sqlite project
 
