@@ -34,3 +34,7 @@ Before moving your product to production, remember to modify the `.env` file. Pu
 # 2) Project installation with Sail
 
 **Not working not implemented.**
+
+Since I work on a Windows machine, I didn't use Sail. I tried several ways of running the project with Sail in my windows machine, but I got "Ports not available", "Command not found", and many other errores. I have Docker Desktop and the ubuntu app, but it didn't worked for me.
+
+If I found a solution today I will update this page. Thanks!
