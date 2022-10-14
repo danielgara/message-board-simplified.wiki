@@ -1,6 +1,7 @@
 # Project architecture
 
 Next figure shows the project architecture.
+![project architecture](https://i.ibb.co/yns9wZY/Story-Hunter-architecture-drawio.png)
 
 ## Project execution flow example
 
