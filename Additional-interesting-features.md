@@ -21,3 +21,16 @@ Next figure shows the minimalistic CI/CD workflow.
 
 * You can find a running version of the sqlite project [here](http://35.232.78.130/public/api/v1/threads).
 * If you want to run this project, you just need to install docker and execute the next command `sudo docker run -d -p 80:80 --name message-board danielgara/message-board-simplified-sqlite`
+
+## 2) Message board complex first version
+
+Before implementing this repository, I created a more complex version of the message board project. That version can be found [here](https://github.com/danielgara/laravel-message-board).
+
+This version includes a more flexible but complex architecture. It was designed with:
+* [DTOs:](https://github.com/danielgara/laravel-message-board/tree/main/app/DTOs) to transform request into eloquent models.
+* [Repositories:](https://github.com/danielgara/laravel-message-board/tree/main/app/Repositories) to separate the database actions in another layer.
+* [Interfaces:](https://github.com/danielgara/laravel-message-board/tree/main/app/Interfaces) to define contracts to repositories and allow Dependency inversion.
+* [Controllers with dependency inversion of repositories:](https://github.com/danielgara/laravel-message-board/blob/main/app/Http/Controllers/V1/Auth/AuthController.php) to make the system more flexible in case of use another repository with another storage information system.
+* [Provider:](https://github.com/danielgara/laravel-message-board/blob/main/app/Providers/RepositoryServiceProvider.php) to inject the proper dependency.
+
+However, code was more complex, methods contained more lines of code, and I cannot use some Laravel elements to avoid breaking some of the architecture rules of the message board complex project. So, that is an unfinished project, and I decided to create the simplified version that I presented to you.
