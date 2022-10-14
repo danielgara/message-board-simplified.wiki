@@ -30,3 +30,7 @@ Follow the next steps to install the project:
 ## Project for production
 
 Before moving your product to production, remember to modify the `.env` file. Put the `APP_DEBUG` variable to `false`. And the `APP_ENV` variable to `production`.
+
+# 2) Project installation with Sail
+
+**Not working not implemented.**
