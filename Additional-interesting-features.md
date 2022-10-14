@@ -1,4 +1,18 @@
 # Additional interesting features
 Following I present some additional interesting features designed during the development of this project.
 
-## Message board sqlite project with minimalistic CI/CD
+## 1) Message board sqlite project with minimalistic CI/CD
+Based on a board message project version that doesn't use Laravel Sail. I created a repository called "[message-board-simplified-sqlite](https://github.com/danielgara/message-board-simplified-sqlite)", which can be found [here](https://github.com/danielgara/message-board-simplified-sqlite).
+
+**This sqlite project was:**
+* Configured to work with sqlite and a minimal database was added.
+* [Dockerized](https://github.com/danielgara/message-board-simplified-sqlite/blob/main/Dockerfile).
+* A new un-authenticated route and [controller method](https://github.com/danielgara/message-board-simplified-sqlite/blob/main/app/Http/Controllers/V1/Threads/ThreadController.php#L85) was added to show all threads by pagination.
+* A couple of [simple tests](https://github.com/danielgara/message-board-simplified-sqlite/blob/main/tests/Feature/BoardTest.php) were added. 
+* A couple of [github workflow actions](https://github.com/danielgara/message-board-simplified-sqlite/tree/main/.github/workflows) were included.
+* And a minimalistic CI/CD was defined. 
+
+Figure 1 shows the minimalistic CI/CD workflow.
+Missing figure.
+
+### Running or checking the sqlite project
