@@ -12,7 +12,10 @@ Based on a board message project version that doesn't use Laravel Sail. I create
 * A couple of [github workflow actions](https://github.com/danielgara/message-board-simplified-sqlite/tree/main/.github/workflows) were included.
 * And a minimalistic CI/CD was defined. 
 
-Next figure shows the minimalistic CI/CD workflow.
+Next figure shows the minimalistic CI/CD workflow. It is a complete automated process. When the process starts, it takes like five minutes to automatically deploy to production. It uses Watchtower.
+
+**Watchtower** is an application that will monitor your running Docker containers and watch for changes to the images that those containers were originally started from. If watchtower detects that an image has changed, it will automatically restart the container using the new image.
+
 ![CI/CD workflow](https://i.ibb.co/52WBhYh/Story-Hunter-drawio.png)
 
 **Note:** the previous implementation has many issues and concerns, about data persistence and more, but it is just a simple example of what I can do.
