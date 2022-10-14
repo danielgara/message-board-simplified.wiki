@@ -2,7 +2,7 @@
 A simplified message board Laravel API system.
 
 # Available documentation
-Following, we will present the available documentation.
+Following, I will present the available documentation.
 - [Project installation](https://github.com/danielgara/message-board-simplified/wiki/)
 - [Project architecture](https://github.com/danielgara/message-board-simplified/wiki/)
 - [Project coding style](https://github.com/danielgara/message-board-simplified/wiki/Project-coding-style)
