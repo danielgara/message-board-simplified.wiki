@@ -12,7 +12,7 @@ Based on a board message project version that doesn't use Laravel Sail. I create
 * A couple of [github workflow actions](https://github.com/danielgara/message-board-simplified-sqlite/tree/main/.github/workflows) were included.
 * And a minimalistic CI/CD was defined. 
 
-Figure 1 shows the minimalistic CI/CD workflow.
+Next figure shows the minimalistic CI/CD workflow.
 ![CI/CD workflow](https://i.ibb.co/52WBhYh/Story-Hunter-drawio.png)
 
 **Note:** the previous implementation has many issues and concerns, about data persistence and more, but it is just a simple example of what I can do.
