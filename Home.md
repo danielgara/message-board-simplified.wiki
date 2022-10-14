@@ -1,5 +1,5 @@
 # Message board
-A simplified message board Laravel API system.
+A simplified message board Laravel API system with Laravel Sanctum.
 
 # Available documentation
 Following, I will present the available documentation.
