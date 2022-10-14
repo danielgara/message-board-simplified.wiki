@@ -1,6 +1,6 @@
-# Laravel pint
+# Laravel Pint
 
-Message board project uses Laravel pint. Laravel Pint is an opinionated PHP code style fixer for minimalists. Pint is built on top of PHP-CS-Fixer and makes it simple to ensure that your code style stays clean and consistent. More info can be found [here](https://laravel.com/docs/9.x/pint). 
+Message board project uses Laravel Pint. Laravel Pint is an opinionated PHP code style fixer for minimalists. Pint is built on top of PHP-CS-Fixer and makes it simple to ensure that your code style stays clean and consistent. More info can be found [here](https://laravel.com/docs/9.x/pint). 
 
 # Code development
 
