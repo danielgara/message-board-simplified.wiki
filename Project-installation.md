@@ -21,6 +21,12 @@ Follow the next steps to install the project:
 8. Run the command `php artisan migrate`.
 9. Run the command `php artisan serve`. Then, you will see in `http://127.0.0.1:8000/` the laravel application running.
 
+## Project execution
+
+1. Once the application is running, you can use postman or another tool to test the project.
+2. Before testing the application you should open another command line, to execute the command `php artisan queue:work`. Running this command will instruct Laravel to create an instance of your application and start executing jobs.
+3. Then you can test the project. [Here](https://documenter.getpostman.com/view/23843699/2s8479yw2e) you can find the available API endpoints and how to use them.
+
 ## Project for production
 
 Before moving your product to production, remember to modify the `.env` file. Put the `APP_DEBUG` variable to `false`. And the `APP_ENV` variable to `production`.
