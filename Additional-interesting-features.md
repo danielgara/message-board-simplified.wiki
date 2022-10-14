@@ -16,3 +16,6 @@ Figure 1 shows the minimalistic CI/CD workflow.
 Missing figure.
 
 ### Running or checking the sqlite project
+
+* You can find a running version of the sqlite project [here](http://35.232.78.130/public/api/v1/threads).
+* If you want to run this project, you just need to install docker and execute the next command `sudo docker run -d -p 80:80 --name message-board danielgara/message-board-simplified-sqlite`
